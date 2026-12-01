@@ -1,0 +1,5 @@
+This is my first Git program.
+git status
+git add file1.txt
+git commit-m"Added first file"
+git log
